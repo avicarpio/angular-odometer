@@ -1,0 +1,31 @@
+// Structural styles only — no colors, fonts, sizes, or decoration.
+// Style everything from the outside via font-size, color, width, gap, etc.
+
+:host {
+  display: inline-block;
+}
+
+.odometer {
+  display: inline-flex;
+}
+
+.digit-slot {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  position: relative;
+}
+
+.digit-track {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.digit {
+  height: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

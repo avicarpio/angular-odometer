@@ -1,0 +1,14 @@
+<span class="odometer">
+  @for (digit of digits; track trackByIndex($index)) {
+    <span class="digit-slot">
+      <span
+        class="digit-track"
+        [style.transform]="getTransform(digit)"
+      >
+        @for (num of numberSequence; track num) {
+          <span class="digit">{{ num }}</span>
+        }
+      </span>
+    </span>
+  }
+</span>
